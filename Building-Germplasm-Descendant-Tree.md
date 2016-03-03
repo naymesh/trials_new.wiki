@@ -19,7 +19,6 @@ findDescendants (rootGermplasm) {
 			if (candicateDescendant.gpid1 == rootGermplasm.gid OR candicateDescendant.gpid2 == rootGermplasm.gid) {
 				add candicateDescendant to descendants array
 			}
-
 		}
 
 		else if (candicateDescendant is derivative: gnpgs = -1 ) {
@@ -27,7 +26,6 @@ findDescendants (rootGermplasm) {
 			if (candicateDescendant.gpid2 == rootGermplasm.gid) {
 				add candicateDescendant to descendants array
 			}
-
 		}
 
 		else if (candicateDescendant is maintenance germplasm : check the methodType = MAN) {
@@ -37,8 +35,6 @@ findDescendants (rootGermplasm) {
 			}
 		}
 	}
-
 	return descendants
-
 }
 ```
