@@ -1,6 +1,7 @@
 ```
 buildDescendantTree(rootGermplasm) {
-    descendants = findDescendants(rootGermplasm) 
+    descendants = findDescendants(rootGermplasm)
+    rootGermplasm.addDescendants(descendants) 
     forEach (d in descendants) {
         buildDescendantTree(d)
     }
